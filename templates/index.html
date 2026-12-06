@@ -1,79 +1,79 @@
 
 <!DOCTYPE html>
-<html lang='pt-br'>
+<html lang="pt-br">
 
 <head>
-
-    <meta charset='UTF-8'>
-
-    <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Meu Portfólio | Diogo</title>
 
-    <link rel='stylesheet' href="{{ url_for('static', filename='css/style.css') }}">
-
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
 </head>
 
 <body>
 
+    <!-- MENU SUPERIOR -->
     <header>
-
-        <nav class='menu'>
+        <nav class="menu">
 
             <h2>Diogo Mosca</h2>
 
-<ul>
-    <li><a href='#inicio'>Início</a></li>
-    <li><a href='#sobre'>Sobre mim</a></li>
-    <li><a href='#habilidades'>Habilidades</a></li>
-    <li><a href='#projetos'>Projetos</a></li>
-    <li><a href='#tecnologias'>Tecnologias</a></li>
-    <li><a href='#contato'>Contato</a></li>
-</ul>
+            <ul>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#sobre">Sobre mim</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#tecnologias">Tecnologias</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
 
         </nav>
-
     </header>
 
+    <!-- INÍCIO -->
+    <section id="inicio" class="inicio">
 
+        <div class="apresentacao">
 
-<section id='inicio' class='inicio'>
+            <img
+                src="{{ url_for('static', filename='351973900.jfif') }}"
+                alt="Foto de perfil de Diogo"
+                class="foto-perfil"
+            >
 
-    <div class='apresentacao'>
+            <p class="destaque">
+                BEM-VINDO AO MEU PORTFÓLIO
+            </p>
 
-        <p class='destaque'>
-            BEM-VINDO AO MEU PORTFÓLIO
-        </p>
+            <h1>
+                Olá, eu sou <span>Diogo Mosca</span>
+            </h1>
 
-        <h1>
-            Olá, eu sou <span>Diogo Mosca</span>
-        </h1>
+            <h2>
+                Estudante de Tecnologia da Informação
+            </h2>
 
-        <h2>
-            Estudante de Tecnologia da Informação
-        </h2>
+            <p>
+                Sou estudante de Tecnologia da Informação e estou
+                desenvolvendo minhas habilidades em programação,
+                desenvolvimento web e tecnologia.
 
-        <p>
-            Sou estudante de Tecnologia da Informação e estou
-            desenvolvendo minhas habilidades em programação,
-            desenvolvimento web e tecnologia.
+                Tenho interesse em aprender novas ferramentas,
+                desenvolver soluções e construir minha carreira
+                profissional na área de TI.
+            </p>
 
-            Tenho interesse em aprender novas ferramentas,
-            desenvolver soluções e construir minha carreira
-            profissional na área de TI.
-        </p>
+            <a href="#projetos" class="botao">
+                Conheça meus projetos
+            </a>
 
-        <a href='#projetos' class='botao'>
-            Conheça meus projetos
-        </a>
+        </div>
 
-    </div>
+    </section>
 
-</section>
-
-
-
-    <section id='sobre' class='secao'>
+    <!-- SOBRE MIM -->
+    <section id="sobre" class="secao">
 
         <h2>Sobre mim</h2>
 
@@ -86,127 +86,124 @@
 
     </section>
 
-<section id='habilidades' class='secao'>
+    <!-- HABILIDADES -->
+    <section id="habilidades" class="secao">
 
-    <h2>Minhas habilidades</h2>
+        <h2>Minhas habilidades</h2>
 
-    <p class='descricao'>
-        Tecnologias que estou aprendendo e desenvolvendo
-        ao longo da minha jornada na área de TI.
-    </p>
-
-    <div class='habilidades-container'>
-
-        <div class='habilidade-card'>
-            <h3>Python</h3>
-            <p>Programação e lógica de programação.</p>
-        </div>
-
-        <div class='habilidade-card'>
-            <h3>HTML</h3>
-            <p>Estruturação de páginas web.</p>
-        </div>
-
-        <div class='habilidade-card'>
-            <h3>CSS</h3>
-            <p>Estilização e design de sites.</p>
-        </div>
-
-        <div class='habilidade-card'>
-            <h3>Flask</h3>
-            <p>Desenvolvimento web utilizando Python.</p>
-        </div>
-
-    </div>
-
-</section>
-
-
-
-    <section id='projetos' class='secao'>
-
-
-<h2>Meus projetos</h2>
-
-<p class='descricao'>
-    Conheça alguns dos projetos que estou desenvolvendo
-    durante minha jornada na área de tecnologia.
-</p>
-
-<div class='projetos-container'>
-
-    <div class='projeto-card'>
-        <h3>Meu Portfólio</h3>
-
-        <p>
-            Desenvolvimento do meu primeiro site pessoal
-            utilizando HTML, CSS e Python com Flask.
+        <p class="descricao">
+            Tecnologias que estou aprendendo e desenvolvendo
+            ao longo da minha jornada na área de TI.
         </p>
 
-        <span>HTML | CSS | Python | Flask</span>
-    </div>
+        <div class="habilidades-container">
 
-    <div class='projeto-card'>
-        <h3>Estudos em Python</h3>
+            <div class="habilidade-card">
+                <h3>Python</h3>
+                <p>Programação e lógica de programação.</p>
+            </div>
 
-        <p>
-            Exercícios e atividades práticas para desenvolver
-            conhecimentos em lógica de programação e Python.
-        </p>
+            <div class="habilidade-card">
+                <h3>HTML</h3>
+                <p>Estruturação de páginas web.</p>
+            </div>
 
-        <span>Python | Lógica de programação</span>
-    </div>
+            <div class="habilidade-card">
+                <h3>CSS</h3>
+                <p>Estilização e design de sites.</p>
+            </div>
 
-    <div class='projeto-card'>
-        <h3>Projetos em Desenvolvimento</h3>
+            <div class="habilidade-card">
+                <h3>Flask</h3>
+                <p>Desenvolvimento web utilizando Python.</p>
+            </div>
 
-        <p>
-            Novas ideias e aplicações que estou desenvolvendo
-            para aprimorar meus conhecimentos em tecnologia.
-        </p>
-
-        <span>Programação | Tecnologia</span>
-    </div>
-
-</div>
+        </div>
 
     </section>
 
+    <!-- PROJETOS -->
+    <section id="projetos" class="secao">
 
-        <!-- TECNOLOGIAS QUE ESTOU APRENDENDO -->
+        <h2>Meus projetos</h2>
 
-    <section id='tecnologias' class='secao'>
+        <p class="descricao">
+            Conheça alguns dos projetos que estou desenvolvendo
+            durante minha jornada na área de tecnologia.
+        </p>
+
+        <div class="projetos-container">
+
+            <div class="projeto-card">
+                <h3>Meu Portfólio</h3>
+
+                <p>
+                    Desenvolvimento do meu primeiro site pessoal
+                    utilizando HTML, CSS e Python com Flask.
+                </p>
+
+                <span>HTML | CSS | Python | Flask</span>
+            </div>
+
+            <div class="projeto-card">
+                <h3>Estudos em Python</h3>
+
+                <p>
+                    Exercícios e atividades práticas para desenvolver
+                    conhecimentos em lógica de programação e Python.
+                </p>
+
+                <span>Python | Lógica de programação</span>
+            </div>
+
+            <div class="projeto-card">
+                <h3>Projetos em Desenvolvimento</h3>
+
+                <p>
+                    Novas ideias e aplicações que estou desenvolvendo
+                    para aprimorar meus conhecimentos em tecnologia.
+                </p>
+
+                <span>Programação | Tecnologia</span>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- TECNOLOGIAS -->
+    <section id="tecnologias" class="secao">
 
         <h2>Tecnologias que estou aprendendo</h2>
 
-        <p class='descricao'>
+        <p class="descricao">
             Conheça as ferramentas e tecnologias que estou
             estudando para desenvolver minha carreira em TI.
         </p>
 
-        <div class='habilidades-container'>
+        <div class="habilidades-container">
 
-            <div class='habilidade-card'>
+            <div class="habilidade-card">
                 <h3>Python</h3>
                 <p>Linguagem de programação.</p>
             </div>
 
-            <div class='habilidade-card'>
+            <div class="habilidade-card">
                 <h3>HTML5</h3>
                 <p>Estruturação de páginas web.</p>
             </div>
 
-            <div class='habilidade-card'>
+            <div class="habilidade-card">
                 <h3>CSS3</h3>
                 <p>Estilização e design de sites.</p>
             </div>
 
-            <div class='habilidade-card'>
+            <div class="habilidade-card">
                 <h3>Flask</h3>
                 <p>Desenvolvimento web com Python.</p>
             </div>
 
-            <div class='habilidade-card'>
+            <div class="habilidade-card">
                 <h3>Git e GitHub</h3>
                 <p>Controle de versão e hospedagem de projetos.</p>
             </div>
@@ -215,53 +212,53 @@
 
     </section>
 
-    <section id='contato' class='secao'>
+    <!-- CONTATO -->
+    <section id="contato" class="secao">
 
+        <h2>Entre em contato</h2>
 
-<h2>Entre em contato</h2>
+        <p class="descricao">
+            Estou aberto a oportunidades, conexões profissionais
+            e novos desafios na área de tecnologia.
+        </p>
 
-<p class='descricao'>
-    Estou aberto a oportunidades, conexões profissionais
-    e novos desafios na área de tecnologia.
-</p>
+        <div class="contato-container">
 
-<div class='contato-container'>
+            <div class="contato-card">
+                <h3>E-mail</h3>
+                <p>Entre em contato por e-mail.</p>
+                <a href="mailto:diomosca114@gmail.com">Enviar e-mail</a>
+            </div>
 
-    <div class='contato-card'>
-        <h3>E-mail</h3>
-        <p>Entre em contato por e-mail.</p>
-        <a href='mailto:diomosca114@gmail.com'>Enviar e-mail</a>
-    </div>
+            <div class="contato-card">
+                <h3>GitHub</h3>
+                <p>Veja meus códigos e projetos.</p>
+                <a href="https://github.com/DiogoMosca" target="_blank">
+                    Acessar GitHub
+                </a>
+            </div>
 
-
-    <div class='contato-card'>
-    <h3>GitHub</h3>
-    <p>Veja meus códigos e projetos.</p>
-    <a href='https://github.com/DiogoMosca' target='_blank'>Acessar GitHub</a>
-</div>
-
-</div>
-
+        </div>
 
     </section>
 
+    <!-- RODAPÉ -->
+    <footer>
 
-  <footer>
+        <h3>Diogo Mosca</h3>
 
-    <h3>Diogo Mosca</h3>
+        <p>Estudante de Tecnologia da Informação</p>
 
-    <p>Estudante de Tecnologia da Informação</p>
+        <p>
+            Desenvolvendo conhecimentos em programação,
+            desenvolvimento web e tecnologia.
+        </p>
 
-    <p>
-        Desenvolvendo conhecimentos em programação,
-        desenvolvimento web e tecnologia.
-    </p>
+        <p class="copyright">
+            © 2026 Diogo Mosca - Todos os direitos reservados.
+        </p>
 
-    <p class='copyright'>
-        © 2026 Diogo Mosca - Todos os direitos reservados.
-    </p>
+    </footer>
 
-</footer>
 </body>
-
 </html>
